@@ -69,29 +69,6 @@ const podcasts = await getCollection("podcasts");
                     <div class="news-container-see-more has-text-centered">
                         <a see-more>[see more]</a>
                     </div>
-                    <h1 class="section-title mt-4">Publications</h1>
-                    <div class="publications">
-                        {
-                            publications.map((x) => (
-                                <Publication publication={x.data} />
-                            ))
-                        }
-                    </div>
-                    <h1 class="section-title mt-4">Talks + Podcasts</h1>
-                    <div class="talks">
-                        {
-                            talks.map((x) => (
-                                <Talk talk={x.data} />
-                            ))
-                        }
-                    </div> 
-                    <div class="podcasts">
-                        {
-                            podcasts.map((x) => (
-                                <Podcast podcast={x.data} />
-                            ))
-                        }
-                    </div>
                 </div>
             </div>
         </div>
@@ -108,7 +85,7 @@ const podcasts = await getCollection("podcasts");
         a.addEventListener('click', see_more_news);
     })
 
-    let height = 100;
+    let height = 150;
     function updateHeight() {
         news.style.maxHeight = `${height}px`;
     }

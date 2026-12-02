@@ -24,6 +24,10 @@ p > a {
     font-weight: normal;
 }
 
+h1.page-title {
+    margin: 0;
+}
+
 h1.section-title {
     font-size: 1.5rem;
     font-weight: bold;

@@ -16,6 +16,9 @@ const { page } = Astro.props;
         <div id="navbar-menu" class="is-size-6 is-flex navbar-menu is-justify-content-end">
             <a class="is-size-6 navbar-item" href="/" class:list={[{'is-active': page == 'about'}]}> about </a>
             <!--             <a class="navbar-item is-size-5" href="/publications"> Publications </a> -->
+            <a class="is-size-6 navbar-item" href="/publications" class:list={[{'is-active': page == 'publications'}]}> publications </a>
+            <a class="is-size-6 navbar-item" href="/talks" class:list={[{'is-active': page == 'talks'}]}> talks + podcasts </a>
+            <a class="is-size-6 navbar-item" href="/misc" class:list={[{'is-active': page == 'misc'}]}> misc </a>
             <a
                 class="is-size-6 navbar-item"
                 target="_blank"
@@ -24,7 +27,6 @@ const { page } = Astro.props;
                 cv
             </a>
             <!-- <a class="is-size-6 navbar-item" href="/photos" class:list={[{'is-active': page == 'photos'}]}> photos </a> -->
-            <a class="is-size-6 navbar-item" href="/misc" class:list={[{'is-active': page == 'misc'}]}> misc </a>
             <!--             <a class="is-size-6 navbar-item" target='_blank' href="https://nothingtohide.online"> nothingtohide </a> -->
             <!--             <a class="is-size-6 navbar-item" href="/misc"> misc </a> -->
         </div>
