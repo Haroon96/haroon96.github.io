@@ -67,4 +67,20 @@ const { page } = Astro.props;
     .navbar-menu a.navbar-item.is-active {
         font-weight: bold;
     }
+
+    @media screen and (max-width:769px) {
+        .navbar a {
+            margin-left: 0;
+            text-align: center;
+        }
+
+        .navbar-menu1 {
+            margin-left: 0;
+        }
+
+        .navbar .container {
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+    }
 </style>

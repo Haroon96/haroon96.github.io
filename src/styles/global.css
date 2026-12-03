@@ -68,16 +68,3 @@ h2.external-links a::after {
     color: var(--accent) !important;
 }
 
-@media screen and (max-width:769px) {
-    .navbar a {
-        margin-left: 0;
-    }
-
-    .navbar-menu1 {
-        margin-left: 0;
-    }
-
-    .navbar .container {
-        flex-direction: column;
-    }
-}
