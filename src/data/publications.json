@@ -9,6 +9,7 @@
       "Magdalena Wojcieszak"
     ],
     "year": 2026,
+    "published": false,
     "venue": "arXiv pre-print",
     "urls": [
       {
@@ -29,6 +30,7 @@
       "Sylvan Zheng"
     ],
     "year": 2026,
+    "published": false,
     "venue": "arXiv pre-print",
     "urls": [
       {
@@ -46,6 +48,7 @@
       "Anshuman Chhabra"
     ],
     "year": 2025,
+    "published": true,
     "venue": "International Joint Conference on Natural Language Processing & Asia-Pacific Chapter of the Association for Computational Linguistics (**IJCNLP**-**AACL**)",
     "urls": [
       {
@@ -65,6 +68,7 @@
       "Anshuman Chhabra"
     ],
     "year": 2025,
+    "published": true,
     "venue": "Association for Computational Linguistics (**ACL**)",
     "urls": [
       {
@@ -83,6 +87,7 @@
       "Magdalena Wojcieszak"
     ],
     "year": 2024,
+    "published": true,
     "venue": "PNAS Nexus",
     "urls": [
       {
@@ -107,6 +112,7 @@
       "Zubair Shafiq"
     ],
     "year": 2023,
+    "published": true,
     "venue": "Proceedings of the National Academy of Sciences (**PNAS**)",
     "urls": [
       {
@@ -129,6 +135,7 @@
       "Zubair Shafiq"
     ],
     "year": 2022,
+    "published": true,
     "venue": "The Network and Distributed System Security Symposium (**NDSS**)",
     "urls": [
       {
@@ -151,6 +158,7 @@
       "Zubair Shafiq"
     ],
     "year": 2021,
+    "published": false,
     "venue": "arXiv pre-print",
     "urls": [
       {

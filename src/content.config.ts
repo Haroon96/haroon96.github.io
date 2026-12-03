@@ -9,6 +9,7 @@ const publications = defineCollection({
         authors: z.array(z.string()),
         year: z.number(),
         venue: z.string(),
+        published: z.boolean(),
         urls: z.array(z.object({
             name: z.string(),
             url: z.string()

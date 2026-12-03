@@ -46,7 +46,7 @@ const podcasts = await getCollection("podcasts");
                             <GitHub href="https://github.com/haroon96" />
                         </li>
                         <li>
-                            <Email href="mailto:mharoon@ucdavis.edu" />
+                            <Email href="mailto:m_haroon96@hotmail.com" />
                         </li>
                         <li>
                             <LinkedIn href="https://linkedin.com/in/haroon96" />
@@ -69,12 +69,21 @@ const podcasts = await getCollection("podcasts");
                     <div class="news-container-see-more has-text-centered">
                         <a see-more>[see more]</a>
                     </div>
+                    <h1 class="section-title mt-4">Published Works</h1>
+                    <div class="publications">
+                        {
+                            publications.map((x) => 
+                                x.data.published && (
+                                    <Publication publication={x.data} />
+                                )
+                            )
+                        }
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 </Layout>
-
 
 <script>
 
@@ -85,7 +94,7 @@ const podcasts = await getCollection("podcasts");
         a.addEventListener('click', see_more_news);
     })
 
-    let height = 150;
+    let height = 100;
     function updateHeight() {
         news.style.maxHeight = `${height}px`;
     }
