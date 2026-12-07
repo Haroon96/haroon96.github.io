@@ -13,7 +13,7 @@ const { page } = Astro.props;
                 </a>
             </h1>
         </div>
-        <div id="navbar-menu" class="is-size-6 is-flex navbar-menu is-justify-content-end">
+        <div id="navbar-menu" class="is-size-6 is-flex navbar-menu">
             <a class="is-size-6 navbar-item" href="/" class:list={[{'is-active': page == 'about'}]}> about </a>
             <!--             <a class="navbar-item is-size-5" href="/publications"> Publications </a> -->
             <a class="is-size-6 navbar-item" href="/publications" class:list={[{'is-active': page == 'publications'}]}> publications </a>
@@ -53,6 +53,7 @@ const { page } = Astro.props;
     .navbar-menu {
         background-color: transparent !important;
         box-shadow: none !important;
+        justify-content: end;
     }
 
     .navbar-menu a.navbar-item {
@@ -74,13 +75,13 @@ const { page } = Astro.props;
             text-align: center;
         }
 
-        .navbar-menu1 {
-            margin-left: 0;
+        .navbar-menu {
+            flex-wrap: wrap;
+            justify-content: center;
         }
 
         .navbar .container {
             flex-direction: column;
-            flex-wrap: wrap;
         }
     }
 </style>
