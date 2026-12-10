@@ -1,0 +1,61 @@
+---
+import haroon from "../images/haroon.jpg";
+
+import X from "../components/social/X.astro";
+import Email from "../components/social/Email.astro";
+import GitHub from "../components/social/GitHub.astro";
+import LinkedIn from "../components/social/LinkedIn.astro";
+import Scholar from "../components/social/Scholar.astro";
+
+---
+<div>
+<div>
+    <figure class="image avatar">
+        <img src={haroon.src} />
+    </figure>
+</div>
+<ul class="social-list mt-4 is-flex is-justify-content-space-evenly">
+    <li>
+        <X href="https://x.com/mharoon_" />
+    </li>
+    <li>
+        <GitHub href="https://github.com/haroon96" />
+    </li>
+    <li>
+        <Email href="mailto:mharoon.phd@gmail.com" />
+    </li>
+    <li>
+        <LinkedIn href="https://linkedin.com/in/haroon96" />
+    </li>
+    <li>
+        <Scholar
+            href="https://scholar.google.com/citations?user=4xJAZK8AAAAJ&hl=en"
+        />
+    </li>
+</ul>
+</div>
+
+<style>
+.avatar {
+    max-width: 192px;
+}
+
+.avatar img {
+    border-radius: 10% 10% 10% 10%;
+}
+
+ul.social-list > li {
+    margin-bottom: 0.2em;
+    font-size: 0.8em;
+    text-align: right;
+}
+
+ul.social-list :global(svg) {
+    fill: #aaa;
+}
+
+ul.social-list :global(svg:hover) {
+    fill: var(--accent);
+}
+
+</style>

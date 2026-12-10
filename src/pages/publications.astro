@@ -6,15 +6,9 @@ import Publication from "../components/Publication.astro";
 import News from "../components/News.astro";
 import Talk from "../components/Talk.astro";
 import Podcast from "../components/Podcast.astro";
+import Personal from "../components/Personal.astro";
 
-import haroon from "../images/haroon.jpg";
 import { Content as Introduction } from "../data/introduction.md";
-
-import X from "../components/social/X.astro";
-import Email from "../components/social/Email.astro";
-import GitHub from "../components/social/GitHub.astro";
-import LinkedIn from "../components/social/LinkedIn.astro";
-import Scholar from "../components/social/Scholar.astro";
 
 const publications = await getCollection("publications");
 ---
@@ -28,32 +22,7 @@ const publications = await getCollection("publications");
                 <div
                     class="column is-flex is-align-items-center is-one-fifth is-flex-direction-column"
                 >
-                    <div>
-                        <figure class="image avatar">
-                            <img src={haroon.src} />
-                        </figure>
-                    </div>
-                    <ul
-                        class="social-list mt-4 is-flex is-justify-content-space-evenly"
-                    >
-                        <li>
-                            <X href="https://x.com/mharoon_" />
-                        </li>
-                        <li>
-                            <GitHub href="https://github.com/haroon96" />
-                        </li>
-                        <li>
-                            <Email href="mailto:mharoon@ucdavis.edu" />
-                        </li>
-                        <li>
-                            <LinkedIn href="https://linkedin.com/in/haroon96" />
-                        </li>
-                        <li>
-                            <Scholar
-                                href="https://scholar.google.com/citations?user=K-B3uIEAAAAJ&hl=en"
-                            />
-                        </li>
-                    </ul>
+                    <Personal />
                 </div>
                 <div class="column is-four-fifths">
                     <h1 class="section-title">Publications</h1>
@@ -95,41 +64,3 @@ const publications = await getCollection("publications");
         }
     }
 </script>
-
-<style>
-    .avatar {
-        max-width: 192px;
-    }
-
-    .avatar img {
-        border-radius: 10% 10% 10% 10%;
-    }
-
-    div.introduction :global(p) {
-        font-size: 1.15rem;
-    }
-
-    ul.social-list {
-        width: 90%;
-    }
-
-    ul.social-list > li {
-        margin-bottom: 0.2em;
-        font-size: 0.8em;
-        text-align: right;
-    }
-
-    ul.social-list :global(svg) {
-        fill: #aaa;
-    }
-
-    ul.social-list :global(svg:hover) {
-        fill: var(--accent);
-    }
-
-    .news-container {
-        overflow: hidden;
-        transition: all linear 0.1s;
-        font-weight: lighter;
-    }
-</style>
